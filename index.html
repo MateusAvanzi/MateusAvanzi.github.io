@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio | Mateus Avanzi</title>
+    <link rel="stylesheet" href="./styles/style.css">
+</head>
+
+<body>
+    <header class="cabecalho">
+        <nav class="cabecalho__menu" aria-label="Navegação principal">
+            <a class="cabecalho__menu__link" href="index.html">Home</a>
+            <a class="cabecalho__menu__link" href="#projetos">Projetos</a>
+            <a class="cabecalho__menu__link" href="curriculo.html">Currículo</a>
+            <a class="cabecalho__menu__link" href="fatec.html">Fatec Jales</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="apresentacao">
+            <div class="apresentacao__conteudo">
+                <p class="apresentacao__etiqueta">Desenvolvedor em formação</p>
+                <h1 class="apresentacao__conteudo__titulo">
+                    Olá, eu sou <span class="titulo-destaque">Mateus Avanzi</span>.
+                </h1>
+                <p class="apresentacao__conteudo__texto">
+                    Sou estudante de programação e Sistemas para Internet, com foco em criar interfaces,
+                    praticar lógica e evoluir constantemente como desenvolvedor. Busco oportunidades para
+                    aplicar tecnologia em projetos úteis, bem construídos e fáceis de usar.
+                </p>
+
+                <div class="apresentacao__acoes" aria-label="Ações principais">
+                    <a class="botao botao--primario" href="#projetos">Ver projetos</a>
+                    <a class="botao botao--secundario" href="curriculo.html">Meu currículo</a>
+                </div>
+
+                <div class="apresentacao__links">
+                    <h2 class="apresentacao__links__subtitulo">Acesse minhas redes</h2>
+                    <div class="apresentacao__links__lista">
+                        <a class="apresentacao__links__navegacao" href="https://github.com/MateusAvanzi" target="_blank" rel="noopener noreferrer">
+                            <img src="./assets/github.png" alt="">
+                            GitHub
+                        </a>
+                        <a class="apresentacao__links__navegacao" href="https://linkedin.com/in/mateus-avanzi-1a2a34270" target="_blank" rel="noopener noreferrer">
+                            <img src="./assets/linkedin.png" alt="">
+                            LinkedIn
+                        </a>
+                        <a class="apresentacao__links__navegacao" href="https://Instagram.com/Mateusavanzi05" target="_blank" rel="noopener noreferrer">
+                            <img src="./assets/instagram.png" alt="">
+                            Instagram
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <img class="apresentacao__imagem" src="./assets/eu.jpg" alt="Foto de Mateus Avanzi">
+        </section>
+
+        <section class="projetos" id="projetos" aria-labelledby="titulo-projetos">
+            <div class="projetos__cabecalho">
+                <p class="apresentacao__etiqueta">Repositórios no GitHub</p>
+                <h2 id="titulo-projetos" class="projetos__titulo">Meus projetos</h2>
+                <p class="projetos__descricao">
+                    Alguns trabalhos desenvolvidos durante meus estudos. Clique em qualquer card para abrir o repositório no GitHub.
+                </p>
+            </div>
+
+            <div class="projetos__grade">
+                <a class="projeto-card" href="https://github.com/MateusAvanzi/atividadecatalogo-mateusavanzi.git" target="_blank" rel="noopener noreferrer" aria-label="Abrir projeto Atividade Catálogo no GitHub">
+                    <span class="projeto-card__numero">01</span>
+                    <h3 class="projeto-card__titulo">Atividade Catálogo</h3>
+                    <p class="projeto-card__texto">
+                        Projeto de catálogo para praticar estrutura de páginas, organização visual e navegação.
+                    </p>
+                    <span class="projeto-card__link">Abrir no GitHub</span>
+                </a>
+
+                <a class="projeto-card" href="https://github.com/MateusAvanzi/grupo-de-estudo.git" target="_blank" rel="noopener noreferrer" aria-label="Abrir projeto Grupo de Estudo no GitHub">
+                    <span class="projeto-card__numero">02</span>
+                    <h3 class="projeto-card__titulo">Grupo de Estudo</h3>
+                    <p class="projeto-card__texto">
+                        Aplicação criada para apoiar organização, colaboração e prática em grupo.
+                    </p>
+                    <span class="projeto-card__link">Abrir no GitHub</span>
+                </a>
+
+                <a class="projeto-card" href="https://github.com/MateusAvanzi/cripto-API.git" target="_blank" rel="noopener noreferrer" aria-label="Abrir projeto Cripto API no GitHub">
+                    <span class="projeto-card__numero">03</span>
+                    <h3 class="projeto-card__titulo">Cripto API</h3>
+                    <p class="projeto-card__texto">
+                        Consumo de API para trabalhar com dados de criptomoedas e reforçar JavaScript.
+                    </p>
+                    <span class="projeto-card__link">Abrir no GitHub</span>
+                </a>
+
+                <a class="projeto-card" href="https://github.com/MateusAvanzi/atividadejames-mateusavanzi.git" target="_blank" rel="noopener noreferrer" aria-label="Abrir projeto Atividade James no GitHub">
+                    <span class="projeto-card__numero">04</span>
+                    <h3 class="projeto-card__titulo">Atividade James</h3>
+                    <p class="projeto-card__texto">
+                        Exercício acadêmico para consolidar fundamentos de desenvolvimento web.
+                    </p>
+                    <span class="projeto-card__link">Abrir no GitHub</span>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <p>Desenvolvido por Mateus Avanzi</p>
+    </footer>
+</body>
+</html>
