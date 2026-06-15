@@ -68,18 +68,6 @@ a {
     transform: translateY(-2px);
 }
 
-.cabecalho__logo,
-.apresentacao__imagem2 {
-    height: 94px;
-    width: auto;
-    object-fit: contain;
-}
-
-.apresentacao__imagem2 {
-    position: static;
-    margin: 0;
-}
-
 .apresentacao {
     display: flex;
     align-items: center;
@@ -326,11 +314,6 @@ a {
 
     .cabecalho__menu {
         gap: 18px;
-    }
-
-    .cabecalho__logo,
-    .apresentacao__imagem2 {
-        height: 72px;
     }
 
     .apresentacao {
